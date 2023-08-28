@@ -15,4 +15,10 @@ Plan & Setting
 Work
 - Prototype
 - Figma
-- 
+- UI Design
+- DB Schema
+- API Document
+- Fianl App View
+
+Reference
+- Links
