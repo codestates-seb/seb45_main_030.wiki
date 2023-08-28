@@ -1,4 +1,4 @@
-Home
+[Home](https://github.com/codestates-seb/seb45_main_030/wiki)
 
 Team
 - Worklog
